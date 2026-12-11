@@ -22,7 +22,7 @@ const schema = z.strictObject({
       clientVersion: z
         .string()
         .regex(/^\d+\.\d+\.\d+$/)
-        .default("0.165.0"),
+        .default("0.177.3"),
       translationMode: z.enum(["minimal", "raw"]).default("minimal"),
     })
     .prefault({}),
